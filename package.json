@@ -34,7 +34,7 @@
     "verify-restore": "tsx scripts/verify-restore.ts"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.3.6",
+    "@cloudflare/vitest-plugin": "1.11.1",
     "@eslint/js": "10.0.1",
     "@tailwindcss/vite": "4.3.3",
     "@types/node": "22.20.2",
